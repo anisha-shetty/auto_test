@@ -1,0 +1,13 @@
+{
+  "name": "auto_test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+  "test": "NODE_OPTIONS='--loader ts-node/esm' npx cucumber-js --import src/steps/**/*.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
